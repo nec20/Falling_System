@@ -1,0 +1,35 @@
+# PyTorch Fall Detection - Bağımlılıklar
+# Python 3.10 - 3.12 desteklenir
+
+# Bilgisayar görüşü ve pose
+opencv-python>=4.8.0
+mediapipe==0.10.14
+
+# Numerik işlemler
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0
+
+# Deep Learning - PyTorch (CUDA 13.0 ile)
+# Yerel kurulum için PyTorch wheel'i ayrıca CUDA index'inden gelmeli:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+# CPU-only sürümü:
+#   pip install torch
+torch>=2.12.0
+torchvision>=0.20.0
+
+# Veri işleme
+scikit-learn>=1.3.0
+
+# Görselleştirme
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Yardımcılar
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+
+# Email (alerts için)
+secure-smtplib>=0.1.1
+
+# GPIO (sadece Raspberry Pi'de)
+# RPi.GPIO>=0.7.1

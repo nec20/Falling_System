@@ -1,0 +1,28 @@
+# MediaPipe BlazePose Fall Detection - Bağımlılıklar
+# Python 3.9 - 3.12 desteklenir (3.13 henüz MediaPipe ile uyumsuz)
+
+# Bilgisayar görüşü
+opencv-python>=4.8.0
+# MediaPipe 0.10.14 son "Solutions API" destekli kararlı versiyon.
+# 0.10.15+ sürümleri sadece yeni Tasks API'sine sahip - bu projeyle çalışmaz.
+mediapipe==0.10.14
+
+# Numerik işlemler
+numpy==1.24.3
+pandas==2.0.3
+
+# Görselleştirme (geliştirme/debug için)
+matplotlib==3.7.2
+
+# Yardımcı kütüphaneler
+scikit-learn==1.3.0
+pillow==10.0.1
+
+# Konfigürasyon
+python-dotenv==1.0.0
+
+# Raspberry Pi GPIO (sadece Pi'de kurulur, Windows'da skip)
+# RPi.GPIO==0.7.1
+
+# Email alerts
+secure-smtplib==0.1.1

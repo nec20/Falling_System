@@ -1,0 +1,88 @@
+{
+    "camera": {
+        "id": 0,
+        "width": 640,
+        "height": 480,
+        "fps": 30
+    },
+    "pose_detection": {
+        "min_detection_confidence": 0.5,
+        "min_tracking_confidence": 0.5,
+        "model_complexity": 0
+    },
+    "data": {
+        "sequence_length": 20,
+        "stride": 5,
+        "use_landmarks_indices": [
+            0,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+        ],
+        "feature_per_landmark": 4
+    },
+    "model": {
+        "architecture": "lstm",
+        "lstm_units_1": 128,
+        "lstm_units_2": 64,
+        "dense_units": 32,
+        "dropout": 0.5,
+        "use_batch_norm": true,
+        "use_bidirectional": true,
+        "l2_regularization": 0.001
+    },
+    "training": {
+        "test_size": 0.2,
+        "val_size": 0.2,
+        "batch_size": 64,
+        "epochs": 40,
+        "learning_rate": 0.001,
+        "early_stopping_patience": 10,
+        "lr_reduce_patience": 3,
+        "random_state": 42,
+        "augmentation_multiplier": 4
+    },
+    "inference": {
+        "model_path": "models/best_model.pt",
+        "torchscript_model_path": "models/best_model.torchscript",
+        "scaler_path": "models/scaler.pkl",
+        "confidence_threshold": 0.7,
+        "vote_window": 3,
+        "vote_threshold": 0.6,
+        "alert_cooldown_seconds": 60
+    },
+    "alert": {
+        "enable_email": false,
+        "enable_buzzer": false,
+        "enable_recording": true,
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 465,
+        "sender_email": "your_email@gmail.com",
+        "sender_password": "your_app_password",
+        "recipient_emails": [
+            "caregiver@email.com"
+        ],
+        "buzzer_pin": 17
+    },
+    "logging": {
+        "log_level": "INFO",
+        "log_file": "logs/cnn_lstm.log",
+        "save_fall_screenshots": true,
+        "screenshot_folder": "recordings/"
+    },
+    "display": {
+        "show_video": true,
+        "show_landmarks": true,
+        "show_probability": true,
+        "show_fps": true
+    }
+}

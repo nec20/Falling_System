@@ -1,0 +1,64 @@
+{
+    "camera": {
+        "id": 0,
+        "width": 640,
+        "height": 480,
+        "fps": 30
+    },
+    "pose_detection": {
+        "min_detection_confidence": 0.5,
+        "min_tracking_confidence": 0.5,
+        "model_complexity": 1
+    },
+    "fall_detection": {
+        "shoulder_angle_threshold": 45,
+        "hip_angle_threshold": 60,
+        "height_threshold": 0.5,
+        "vertical_velocity_threshold": 0.15,
+        "consecutive_fall_frames": 5,
+        "fall_buffer_size": 30,
+        "alert_cooldown_seconds": 60,
+        "min_ankle_visibility": 0.3,
+        "min_knee_visibility": 0.3,
+        "min_hip_visibility": 0.5,
+        "confirmation_seconds": 4.0,
+        "assumed_fps": 30,
+        "safe_regions": [
+            {
+                "name": "kanepe",
+                "x1": 0.2265625,
+                "y1": 0.6270833333333333,
+                "x2": 0.9671875,
+                "y2": 0.98125
+            }
+        ]
+    },
+    "alert": {
+        "enable_email": false,
+        "enable_buzzer": false,
+        "enable_recording": true,
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 465,
+        "sender_email": "your_email@gmail.com",
+        "sender_password": "your_app_password",
+        "recipient_emails": [
+            "parent@email.com",
+            "caregiver@email.com"
+        ],
+        "buzzer_pin": 17,
+        "recording_duration_seconds": 30
+    },
+    "logging": {
+        "log_level": "INFO",
+        "log_file": "logs/fall_detection.log",
+        "save_fall_screenshots": true,
+        "screenshot_folder": "recordings/"
+    },
+    "display": {
+        "show_video": true,
+        "show_landmarks": true,
+        "show_angles": true,
+        "show_fps": true,
+        "show_safe_regions": true
+    }
+}

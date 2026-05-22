@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Veri ve loglar
+data/falls/*.mp4
+data/falls/*.avi
+data/falls/*.mov
+data/normal/*.mp4
+data/normal/*.avi
+data/normal/*.mov
+logs/*.log
+recordings/*.jpg
+recordings/*.png
+recordings/*.mp4
+test_results.json
+tuning_results.json
+
+# Hassas bilgiler
+config.local.json
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Modeller (büyük)
+*.h5
+*.tflite
+*.pkl

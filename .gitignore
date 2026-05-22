@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+*/venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (huge — videos, processed numpy)
+**/data/falls/
+**/data/normal/
+**/data/heldout/
+**/data/processed/
+**/data/external/
+*.npy
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Models (binary — commit ayrı yere veya release)
+**/models/*.pt
+**/models/*.torchscript
+**/models/*.h5
+**/models/*.tflite
+**/models/*.pkl
+**/models/*.png
+
+# Logs & runtime
+**/logs/
+**/recordings/
+*.log
+*.log.*
+
+# Test outputs
+**/test_*.json
+**/heldout_*.json
+**/*_results*.json
+**/final_test_*
+
+# Kaggle / API keys
+.kaggle/
+*.token
+kaggle.json
+access_token
+
+# Notebooks output (committe only source)
+**/.ipynb_checkpoints/

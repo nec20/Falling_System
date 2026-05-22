@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv
+
+# Veri (büyük dosyalar)
+data/falls/*.mp4
+data/falls/*.avi
+data/normal/*.mp4
+data/normal/*.avi
+data/processed/*.npy
+data/processed/sources.json
+
+# Modeller
+models/*.h5
+models/*.tflite
+models/*.pkl
+models/*.png
+models/*.csv
+models/*.json
+
+# Loglar
+logs/*.log
+recordings/*.jpg
+recordings/*.png
+recordings/*.mp4
+test_results_lstm.json
+training_log.csv
+
+# Hassas
+config.local.json
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Geçici
+_tmp/
+_gmdcsa_temp/
